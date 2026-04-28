@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="MobileProyek"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MakananFavorit">
+
+        <!-- SPLASH: halaman pertama -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- MAKANAN FAVORIT: halaman kedua -->
+        <activity android:name=".MakananActivity" />
+
+        <!-- WISATA IMPIAN: halaman ketiga -->
+        <activity android:name=".WisataActivity" />
+
+        <!-- MAIN: tidak dipakai tapi tetap didaftarkan -->
+        <activity android:name=".MainActivity" />
+
+    </application>
+
+</manifest>

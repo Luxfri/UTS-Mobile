@@ -1,0 +1,59 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Foto besar makanan -->
+        <ImageView
+            android:id="@+id/imgMakanan"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/foto_makanan"/>
+
+        <!-- Deskripsi -->
+        <TextView
+            android:id="@+id/tvDeskripsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Mie gacoan ditambah udang keju sudah kombinasi yang bagus"/>
+
+        <!-- Info makanan -->
+        <TextView android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Nama Makanan: Ujang Kedu"/>
+
+        <TextView android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp"
+            android:text=""/>
+
+        <TextView android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Harga: Rp10.0000"/>
+
+        <!-- Foto kecil diri sendiri -->
+        <ImageView
+            android:id="@+id/imgProfil"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="16dp"
+            android:src="@drawable/img_profil"/>
+
+        <!-- Button ke wisata -->
+        <Button
+            android:id="@+id/btnWisata"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:text="Tujuan Destinasi Wisata Impian"/>
+
+    </LinearLayout>
+</ScrollView>
